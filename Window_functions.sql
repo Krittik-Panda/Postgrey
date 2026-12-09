@@ -1,7 +1,8 @@
--- Window functions, also known as analytic functions allow you to perform calculations across a set of rows related to the current row. 
+-- Window functions, also known as analytic functions
+-- allow you to perform calculations across a set of rows related to the current row. 
 
 
--- Defined by an OVER() clause.
+-- In SQL, OVER() is used with window functions to perform calculations across a set of rows without combining them into a single row.
 
 SELECT SUM(salary) as total_departmental_salary FROM Employee
 WHERE dept = 'IT' --this will return only a valuu all all records associate to it 
@@ -17,7 +18,7 @@ WHERE dept = 'IT'  -- without over it will give a ERROR:  column "employee.fname
 -------------------Calculate running sum using OVER()-----------
 
 SELECT fname,salary, SUM(salary) OVER(ORDER BY salary) as running_sum
- FROM Employee
+FROM Employee
 WHERE dept = 'IT'
 
 

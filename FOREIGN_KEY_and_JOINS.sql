@@ -78,42 +78,35 @@ SELECT * FROM order_table;
 
 SELECT * FROM customer_table CROSS JOIN order_table; --show all possible combinations
 -------------------------------------------------------------------
+
+
 SELECT order_name FROM customer_table CROSS JOIN order_table
 GROUP BY order_name; --show all order name 
 
 -------------------------------------------------------------------
+
 SELECT DISTINCT order_name FROM customer_table CROSS JOIN order_table;--show all order name
 
 ---------------------------INNER JOIN----------------------------------------
-
 SELECT * FROM customer_table AS c
 INNER JOIN order_table AS o
 ON c.cust_id = o.cust_id;
-
 -------------------------INNER JOIN + GROUP BY**------------------------------------------
-
-
 SELECT c.cust_name, COUNT(o.order_id), SUM(o.price) as total_purches FROM customer_table AS c
 INNER JOIN order_table AS o
 ON c.cust_id = o.cust_id
 GROUP BY cust_name;
-
-
 -----------------------------------LEFT JION---------------------------------------------
-
-
 SELECT * FROM customer_table AS c
 LEFT JOIN order_table AS o
 ON c.cust_id = o.cust_id
 ORDER BY c.cust_id; -- for better reading
-
-----------------------------------RIGHT JOIN-------------------------------------------
+----------------------------------RIGHT JOIN---------------------------------------------
 
 SELECT * FROM customer_table AS c
 RIGHT JOIN order_table AS o
 ON c.cust_id = o.cust_id
 ;
-
 -----------------------------------------------------------------------------------------
 
 

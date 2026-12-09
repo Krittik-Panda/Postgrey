@@ -16,7 +16,7 @@ WHERE dept = 'HR' AND salary >= 40000
 SELECT * FROM Employee
 WHERE salary BETWEEN 45000 AND 50000;
 
--------DISTINCT ------> remove duplicates------------------------------------
+-------DISTINCT ------> remove duplicates--------------
 
 SELECT DISTINCT dept FROM Employee;
 
@@ -30,6 +30,5 @@ SELECT * FROM Employee
 SELECT * FROM Employee
 	WHERE fname LIKE '_u_a%';
 
-	
 
 	
