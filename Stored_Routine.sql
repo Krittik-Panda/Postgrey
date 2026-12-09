@@ -301,5 +301,9 @@ SELECT * FROM dept_max_sal_emp1('HR');
 -- result of a set-returning function.
 
 -- =====================================================
--- END OF STORED PROCEDURE AND FUNCTION
+--No. A stored procedure and a user-defined function (UDF) are both user-created database routines, but they are different types of routines in PostgreSQL.
+
+--Think of it this way:
+-- User-defined function: A routine that returns a value or table.
+-- Stored procedure: A routine designed to execute a sequence of operations, such as INSERT, UPDATE, or DELETE.
 -- =====================================================
